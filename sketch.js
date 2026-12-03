@@ -37,21 +37,21 @@ function sketch3(p) {
   };
   p.draw = function () {
     //make green rectangle
-    noStroke();
-    fill(70,155,125);
-    rect(240,400,480,800);
+    p.noStroke();
+    p.fill(70,155,125);
+    p.rect(0,0,480,800);
     //make red rectangle
-    noStroke()
-    fill(216,0,0)
-    rect(720,400,480,800)
+    p.noStroke()
+    p.fill(216,0,0)
+    p.rect(480,0,480,800)
     //make pink rectangle
-    noStroke()
-    fill(214,41,132)
-    rect(1200,400,480,800)
+    p.noStroke()
+    p.fill(214,41,132)
+    p.rect(960,0,480,800)
     //Make blue rectangle
-    noStroke()
-    fill(36,154,234)
-    rect(1680,400,480,800)
+    p.noStroke()
+    p.fill(36,154,234)
+    p.rect(1440,0,480,800)
 
   };
 }
