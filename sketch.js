@@ -1,4 +1,5 @@
 let img;
+let img2;
 
 //rectangle mouse scale
 let section1X = 480;
@@ -55,11 +56,15 @@ new p5(sketch1);
 
 // Function for second canvas
 function sketch2(p) {
-  p.setup = function () {
+  p.setup = async function () {
     p.createCanvas(1920, 800);
     p.background(36,154,234);
     p.fill(0);
     p.stroke(255);
+    // load image and create a p5.js image object
+    p.img2 = await p.loadImage('/assets/aboutpage.png');
+    //Draw image 
+    p.image(p.img2,0,0)
   };
   p.draw = function () {
    
@@ -91,7 +96,7 @@ function sketch3(p) {
     p.rect(960,0,section3X,section3Y);
     //Make blue rectangle
     p.noStroke();
-    p.fill(36,154,234);
+    p.fill(155,69,216);
     p.rect(1440,0,section4X,section4Y);
     if (p.mouseY > 700 && p.mouseY < 900) {
       if (p.mouseX > 430 && p.mouseX < 530) {
