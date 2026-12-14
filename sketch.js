@@ -122,7 +122,7 @@ function sketch3(p) {
 
     //Link1
     let link
-    p.link= p.createA('', '3D Modeling', '_blank');
+    p.link= p.createA('https://github.com/bhavyamg1234/Project-3-Portfolio-Main-page/tree/d3f5e17becb695c82df27b24ba1ac1befa781e95/3D%20modeling', '3D Modeling', '_blank');
     p.link.position(465,2677);
     p.link.style('font-size', '30px');
     p.link.style('color','#ffffff');
@@ -130,21 +130,21 @@ function sketch3(p) {
 
     //link2
     let link2
-    p.link2= p.createA('https://p5js.org', 'Photography', '_blank');
+    p.link2= p.createA('https://github.com/bhavyamg1234/Project-3-Portfolio-Main-page/tree/d3f5e17becb695c82df27b24ba1ac1befa781e95/Photography', 'Photography', '_blank');
     p.link2.position(750,2677);
     p.link2.style('font-size', '30px');
     p.link2.style('color','#ffffff');
     p.link2.style('font-family', 'fantasy');
 
     let link3
-    p.link3= p.createA('https://p5js.org', 'Digital Art', '_blank');
+    p.link3= p.createA('https://github.com/bhavyamg1234/Project-3-Portfolio-Main-page/tree/d3f5e17becb695c82df27b24ba1ac1befa781e95/Digital%20Art', 'Digital Art', '_blank');
     p.link3.position(1055,2677);
     p.link3.style('font-size', '30px');
     p.link3.style('color','#ffffff');
     p.link3.style('font-family', 'fantasy');
 
     let link4;
-    p.link4= p.createA('2D Animation', '2DAnimation', '_blank');
+    p.link4= p.createA('https://github.com/bhavyamg1234/Project-3-Portfolio-Main-page/tree/d3f5e17becb695c82df27b24ba1ac1befa781e95/2D%20Animation', '2DAnimation', '_blank');
     p.link4.position(1360,2677);
     p.link4.style('font-size', '30px');
     p.link4.style('color','#ffffff');
