@@ -95,12 +95,14 @@ function sketch2(p) {
     p.noStroke()
     p.textFont('Jazz LET');
     p.textSize(30);
-    p.text("Hi! I am Bhavya Gurumoorthy!I am a student at",1200,250);
-    p.text("Virginia Polytechnic Instituite and State University!",1200,300)
-    p.text("I am currently pursuing a major in Creative Technologies! ",1200,350)
-    p.text("This webisite will be used as a way to host the art I have ",1200,450)
-    p.text("been making during my time a Virginia Tech! Thank you  ",1200,500)
-    p.text("for visiting my portfolio page and I hope you enjoy it!",1200,550)
+    p.text("I wanted to create a portfolio website with multiple",1200,250);
+    p.text("canvases and working links.This work required ",1200,300)
+    p.text("extensive research into P5.js and experimentation ",1200,350)
+    p.text("with techniques.I spent a lot of time in Adobe Illustrator ",1200,400)
+    p.text("aking my illustrations and cover art. I leaned into the ",1200,450)
+    p.text("into the concept of antiquity for this piece! I really",1200,500)
+     p.text("enjoyed making artwork based on statues.Each link leads",1200,550)
+    p.text("to a separate page for the portfolio artworks!",1200,600)
 
     
 
@@ -123,7 +125,7 @@ function sketch3(p) {
     //Link1
     let link
     p.link= p.createA('https://bhavyamg1234.github.io/Project-3-Portfolio-Main-page/3D%20modeling/', '3D Modeling', '_blank');
-    p.link.position(465,2677);
+    p.link.position(465,2560);
     p.link.style('font-size', '30px');
     p.link.style('color','#ffffff');
     p.link.style('font-family', 'fantasy');
@@ -131,21 +133,21 @@ function sketch3(p) {
     //link2
     let link2
     p.link2= p.createA('https://bhavyamg1234.github.io/Project-3-Portfolio-Main-page/Photography/', 'Photography', '_blank');
-    p.link2.position(750,2677);
+    p.link2.position(750,2560);
     p.link2.style('font-size', '30px');
     p.link2.style('color','#ffffff');
     p.link2.style('font-family', 'fantasy');
 
     let link3
     p.link3= p.createA('https://bhavyamg1234.github.io/Project-3-Portfolio-Main-page/Digital%20Art/', 'Digital Art', '_blank');
-    p.link3.position(1055,2677);
+    p.link3.position(1055,2560);
     p.link3.style('font-size', '30px');
     p.link3.style('color','#ffffff');
     p.link3.style('font-family', 'fantasy');
 
     let link4;
     p.link4= p.createA('https://bhavyamg1234.github.io/Project-3-Portfolio-Main-page/2D%20Animation/', '2DAnimation', '_blank');
-    p.link4.position(1360,2677);
+    p.link4.position(1360,2560);
     p.link4.style('font-size', '30px');
     p.link4.style('color','#ffffff');
     p.link4.style('font-family', 'fantasy');
