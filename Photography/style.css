@@ -1,8 +1,15 @@
 html, body {
   margin: 0;
   padding: 0;
-  background-color: rgb(255,169,92) ;
+  background-color: rgb(255,169,92);
 }
 canvas {
   display: block;
+}
+h1{
+color: black;
+  font-family: "luminari", fantasy;
+  font-weight: 900;
+  font-style: normal;
+  text-align: center;
 }
