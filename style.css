@@ -1,7 +1,42 @@
 html, body {
+  body {
   margin: 0;
   padding: 0;
+  background-color: black;
+}
 }
 canvas {
   display: block;
+  padding: 20px;
+  margin: auto;
+}
+
+div.ex-text {
+  display: block;
+  max-width: 600px;
+  margin: auto;
+}
+
+h1{
+  color: white;
+  font-family: "luminari", fantasy;
+  font-weight: 900;
+  font-style: normal;
+  text-align: left;
+  
+}
+p{
+  color: white;
+  font-family: "jazz LET", fantasy;
+  font-weight: 500;
+  font-style: italic;
+  text-align: center;
+}
+
+h2{
+  color:black;
+  font-family: "luminari", fantasy;
+  font-weight: 900;
+  font-style: normal;
+  text-align: right;
 }
