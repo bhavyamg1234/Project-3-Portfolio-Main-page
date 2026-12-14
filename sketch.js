@@ -122,7 +122,7 @@ function sketch3(p) {
 
     //Link1
     let link
-    p.link= p.createA('https://p5js.org', '3D Modeling', '_blank');
+    p.link= p.createA('', '3D Modeling', '_blank');
     p.link.position(465,2677);
     p.link.style('font-size', '30px');
     p.link.style('color','#ffffff');
@@ -144,7 +144,7 @@ function sketch3(p) {
     p.link3.style('font-family', 'fantasy');
 
     let link4;
-    p.link4= p.createA('https://p5js.org', 'Animation', '_blank');
+    p.link4= p.createA('2D Animation', '2DAnimation', '_blank');
     p.link4.position(1360,2677);
     p.link4.style('font-size', '30px');
     p.link4.style('color','#ffffff');
